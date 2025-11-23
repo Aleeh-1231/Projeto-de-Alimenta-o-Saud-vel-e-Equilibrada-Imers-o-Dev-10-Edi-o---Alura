@@ -1,0 +1,177 @@
+[
+  {
+    "nome": "Cenoura",
+    "descricao": "Vegetal de raiz crocante e sabor doce, amplamente utilizado em pratos doces e salgados. É famosa por sua cor laranja vibrante.",
+    "nutrientes": "Rica em betacaroteno (provitamina A), fibras, potássio e antioxidantes.",
+    "beneficios": "Essencial para a saúde da visão, melhora a saúde da pele e fortalece o sistema imunológico.",
+    "link": "https://www.receiteria.com.br/receitas-com-cenoura/"
+  },
+  {
+    "nome": "Couve",
+    "descricao": "Folha verde escura, robusta e muito popular na culinária brasileira, especialmente em caldos e acompanhamentos.",
+    "nutrientes": "Alta concentração de vitaminas K, C e A, além de cálcio e ferro.",
+    "beneficios": "Ajuda na coagulação sanguínea, desintoxicação do organismo e manutenção da saúde óssea.",
+    "link": "https://www.receiteria.com.br/receitas-com-couve/"
+  },
+  {
+    "nome": "Beterraba",
+    "descricao": "Raiz tuberosa de cor intensa, conhecida pelo seu sabor terroso e doce. Pode ser consumida crua ou cozida.",
+    "nutrientes": "Fonte de folato (vitamina B9), manganês, potássio e nitratos.",
+    "beneficios": "Melhora o fluxo sanguíneo, contribui para a redução da pressão arterial e aumenta a resistência física.",
+    "link": "https://www.receiteria.com.br/receitas-com-beterraba/"
+  },
+  {
+    "nome": "Brócolis",
+    "descricao": "Vegetal crucífero com inflorescências verdes, valorizado por sua textura e versatilidade na cozinha.",
+    "nutrientes": "Rico em vitamina C, vitamina K, fibras e sulforafano.",
+    "beneficios": "Possui propriedades anticancerígenas, auxilia na digestão e fortalece a imunidade.",
+    "link": "https://www.receiteria.com.br/receitas-com-brocolis/"
+  },
+  {
+    "nome": "Batata-doce",
+    "descricao": "Tubérculo de sabor adocicado, muito consumido por atletas devido ao seu baixo índice glicêmico.",
+    "nutrientes": "Carboidratos complexos, vitamina A, vitamina C e manganês.",
+    "beneficios": "Fornece energia de liberação lenta, regula os níveis de açúcar no sangue e é ótima para a saúde intestinal.",
+    "link": "https://www.receiteria.com.br/receitas-com-batata-doce/"
+  },
+  {
+    "nome": "Abobrinha",
+    "descricao": "Fruto que se enquadra como vegetal, de casca lisa e sabor neutro, excelente para substituir massas.",
+    "nutrientes": "Baixas calorias, rica em água, vitamina C e potássio.",
+    "beneficios": "Promove a hidratação, ajuda na perda de peso e é benéfica para o coração.",
+    "link": "https://www.receiteria.com.br/receitas-com-abobrinha/"
+  },
+  {
+    "nome": "Pimentão",
+    "descricao": "Vegetal carnudo, encontrado nas cores verde, amarelo e vermelho, que adiciona sabor marcante a diversos pratos.",
+    "nutrientes": "Especialmente o vermelho, é extremamente rico em vitamina C, vitamina B6 e antioxidantes.",
+    "beneficios": "Combate radicais livres, melhora a absorção de ferro e apoia a saúde ocular.",
+    "link": "https://www.receitasnestle.com.br/artigos/receitas-com-pimentao"
+  },
+  {
+    "nome": "Pepino",
+    "descricao": "Vegetal refrescante e crocante, composto majoritariamente por água, ideal para saladas e sucos desintoxicantes.",
+    "nutrientes": "Alto teor de água, vitamina K, potássio e sílica.",
+    "beneficios": "Excelente hidratante, auxilia na digestão e ajuda a reduzir o inchaço.",
+    "link": "https://www.receiteria.com.br/receitas-com-pepino/"
+  },
+  {
+    "nome": "Tomate",
+    "descricao": "Fruto consumido como vegetal, base para molhos, saladas e ingrediente fundamental da culinária global.",
+    "nutrientes": "Rico em licopeno (antioxidante poderoso), vitamina C e potássio.",
+    "beneficios": "Protege contra doenças cardiovasculares e câncer de próstata (quando cozido) e melhora a saúde da pele.",
+    "link": "https://www.receiteria.com.br/receitas-com-tomate/"
+  },
+  {
+    "nome": "Alface",
+    "descricao": "Folhosa básica e popular, com variedades que vão desde a lisa até a crespa, consumida principalmente crua.",
+    "nutrientes": "Vitamina K, folato, ferro e alta quantidade de água.",
+    "beneficios": "Favorece a hidratação, tem efeito calmante suave e auxilia na regulação intestinal.",
+    "link": "https://www.receiteria.com.br/receitas-com-alface/"
+  },
+  {
+    "nome": "Repolho",
+    "descricao": "Vegetal de folhas densas e sobrepostas, da família das crucíferas, usado em saladas, refogados e conservas (chucrute).",
+    "nutrientes": "Rico em vitamina C, vitamina K e fibras dietéticas.",
+    "beneficios": "Melhora a saúde digestiva, tem propriedades anti-inflamatórias e ajuda na desintoxicação.",
+    "link": "https://www.receiteria.com.br/receitas-com-repolho/"
+  },
+  {
+    "nome": "Quiabo",
+    "descricao": "Fruto alongado de textura mucilaginosa quando cozido, muito apreciado na culinária africana e mineira.",
+    "nutrientes": "Vitamina C, magnésio, folato e fibras solúveis.",
+    "beneficios": "Auxilia no controle do colesterol, melhora o trânsito intestinal e ajuda a estabilizar o açúcar no sangue.",
+    "link": "https://www.receiteria.com.br/receitas-com-quiabo/"
+  },
+  {
+    "nome": "Berinjela",
+    "descricao": "Vegetal roxo escuro, esponjoso, usado como substituto de carne em dietas vegetarianas devido à sua textura.",
+    "nutrientes": "Fibras, manganês, potássio e nasunin (antioxidante encontrado na casca).",
+    "beneficios": "Ajuda a reduzir o colesterol LDL, é diurética e tem ação antioxidante protetora do cérebro.",
+    "link": "https://www.receiteria.com.br/receitas-de-berinjela-ao-forno/"
+  },
+  {
+    "nome": "Chuchu",
+    "descricao": "Vegetal de sabor suave e textura macia, com alta concentração de água, muito acessível e versátil.",
+    "nutrientes": "Rico em água, fibras, vitamina C e folato.",
+    "beneficios": "Excelente para dietas de emagrecimento devido às baixas calorias e é ótimo para hidratação.",
+    "link": "https://www.receiteria.com.br/receitas-com-chuchu/"
+  },
+  {
+    "nome": "Abóbora",
+    "descricao": "Variedade de cucurbitáceas, com polpa doce e colorida, usada em sopas, purês e doces.",
+    "nutrientes": "Beta-caroteno, potássio, vitamina C e fibras.",
+    "beneficios": "Promove a saúde dos olhos, fortalece ossos e melhora a imunidade.",
+    "link": "https://www.receiteria.com.br/receitas-com-abobora/"
+  },
+  {
+    "nome": "Mandioca (Aipim)",
+    "descricao": "Tubérculo fundamental na culinária brasileira, fonte de carboidratos, necessita de cozimento completo.",
+    "nutrientes": "Carboidratos de cadeia longa, vitamina C, manganês e potássio.",
+    "beneficios": "Excelente fonte de energia, é livre de glúten e apoia a saúde nervosa e muscular.",
+    "link": "https://www.receiteria.com.br/receitas-com-mandioca/"
+  },
+  {
+    "nome": "Inhame",
+    "descricao": "Tubérculo de sabor neutro e textura farinhenta, conhecido por suas propriedades medicinais e nutritivas.",
+    "nutrientes": "Vitamina C, vitamina B6, potássio e fibras.",
+    "beneficios": "Fortalece o sistema imunológico, ajuda a equilibrar hormônios e fornece energia duradoura.",
+    "link": "https://www.receiteria.com.br/receitas-com-inhame/"
+  },
+  {
+    "nome": "Rúcula",
+    "descricao": "Folha verde-escura com sabor picante e ligeiramente amargo, ótima para saladas e sanduíches.",
+    "nutrientes": "Vitaminas K e A, folato e antioxidantes.",
+    "beneficios": "Auxilia na prevenção de danos celulares e melhora a densidade óssea.",
+    "link": "https://www.receiteria.com.br/receitas-com-rucula/"
+  },
+  {
+    "nome": "Agrião",
+    "descricao": "Folha aquática com sabor apimentado e alto valor nutricional, usada em saladas e sopas.",
+    "nutrientes": "Vitaminas K, A e C, iodo e betacaroteno.",
+    "beneficios": "Poderoso desintoxicante, protege a saúde da tireoide e fortalece o sistema respiratório.",
+    "link": "https://www.receiteria.com.br/receitas-com-agriao/"
+  },
+  {
+    "nome": "Vagem",
+    "descricao": "Feijão verde colhido antes do amadurecimento, de formato alongado e textura tenra.",
+    "nutrientes": "Rica em fibras, vitamina K, manganês e folato.",
+    "beneficios": "Contribui para a saúde óssea e cardiovascular, além de auxiliar no controle do diabetes.",
+    "link": "https://www.receiteria.com.br/receitas-com-vagem/"
+  },
+  {
+    "nome": "Couve-flor",
+    "descricao": "Vegetal crucífero de inflorescência branca, versátil, usado como substituto de arroz ou massa.",
+    "nutrientes": "Vitamina C, vitamina K, folato e colina.",
+    "beneficios": "Promove a saúde do cérebro, combate inflamações e ajuda na desintoxicação hepática.",
+    "link": "https://www.receiteria.com.br/receitas-com-couve-flor/"
+  },
+  {
+    "nome": "Aspargo",
+    "descricao": "Talos verdes e tenros, conhecidos pelo seu sabor delicado e status gourmet, mas acessível em épocas de safra.",
+    "nutrientes": "Folato, vitamina K, vitamina A e cromo.",
+    "beneficios": "Tem propriedades diuréticas, auxilia na digestão e ajuda a metabolizar carboidratos.",
+    "link": "https://www.receiteria.com.br/receitas-com-aspargo/"
+  },
+  {
+    "nome": "Ervilha",
+    "descricao": "Leguminosa consumida como vegetal, de sabor doce e textura macia, geralmente usada fresca ou congelada.",
+    "nutrientes": "Rica em proteína vegetal, fibras, vitaminas K e C.",
+    "beneficios": "Ajuda na saciedade, regula o intestino e contribui para a construção muscular.",
+    "link": "https://www.receiteria.com.br/receitas-com-ervilha/"
+  },
+  {
+    "nome": "Acelga",
+    "descricao": "Folhosa com talos grossos e folhas largas, frequentemente usada em refogados e tortas.",
+    "nutrientes": "Alta em vitaminas A e K, magnésio e potássio.",
+    "beneficios": "Ajuda na regulação da pressão arterial e é excelente para a saúde óssea e nervosa.",
+    "link": "https://www.receiteria.com.br/receitas-com-acelga/"
+  },
+  {
+    "nome": "Nabo",
+    "descricao": "Vegetal de raiz com sabor picante e levemente adocicado, popular em sopas e picles.",
+    "nutrientes": "Vitamina C, fibras e glicosinolatos.",
+    "beneficios": "Fortalece a imunidade e possui compostos que auxiliam na prevenção de certos tipos de câncer.",
+    "link": "https://www.receiteria.com.br/receitas-com-nabo/"
+  }
+]
